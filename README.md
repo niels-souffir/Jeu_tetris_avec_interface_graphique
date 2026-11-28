@@ -1,5 +1,4 @@
-git pull --rebase origin main
-nano README.md# Tetriste
+# Tetriste
 
 Projet réalisé en février 2024 dans le cadre du cours de Programmation C de L2 Mathématiques-Informatique (MIDO) à l'Université Paris-Dauphine.
 
@@ -84,6 +83,51 @@ Pour supprimer les fichiers générés lors de la compilation :
 make clean
 ```
 
+## Comment jouer ?
+
+Le joueur dispose de quatre formes (carré, losange, rond et triangle) et de quatre couleurs (bleu, jaune, rouge et vert).
+
+À chaque tour, il peut insérer la prochaine pièce à gauche ou à droite du plateau, ou effectuer une rotation des pièces déjà présentes.
+
+### Interface graphique (SDL2)
+
+| Commande | Action |
+|---|---|
+| ← | Insérer la prochaine pièce à gauche du plateau. |
+| → | Insérer la prochaine pièce à droite du plateau. |
+| Échap | Mettre le jeu en pause. |
+| Clic sur une couleur | Effectuer une rotation par couleur. |
+| Clic sur une forme | Effectuer une rotation par forme. |
+
+La navigation dans les menus s'effectue à l'aide de la souris.
+
+### Interface terminal (ASCII art)
+
+Les différentes actions possibles sont affichées et numérotées dans le terminal.
+
+Pour effectuer une action (insertion, rotation, pause, sauvegarde, etc.), il suffit de saisir le numéro correspondant, puis d'appuyer sur Entrée.
+
+### Rotations des pièces
+
+En plus des insertions, le joueur peut effectuer des décalages circulaires vers la gauche :
+
+- **Rotation par couleur** : les formes des pièces d'une même couleur sont décalées circulairement, tandis que leurs couleurs restent inchangées.
+- **Rotation par forme** : les couleurs des pièces d'une même forme sont décalées circulairement, tandis que leurs formes restent inchangées.
+
+Ces rotations permettent de créer de nouveaux alignements sans ajouter de pièce au plateau.
+
+Dans la version graphique, il suffit de cliquer sur la forme ou la couleur souhaitée. Dans la version ASCII, il faut saisir le numéro de l'action correspondante, puis appuyer sur Entrée.
+
+### Score et fin de partie
+
+Chaque suppression de pièces rapporte des points. Les suppressions obtenues grâce aux rotations et les suppressions en cascade permettent d'obtenir des points supplémentaires.
+
+La partie se termine lorsque le nombre de pièces sur le plateau dépasse la limite autorisée.
+
+Le joueur doit donc anticiper ses insertions et ses rotations afin de limiter le nombre de pièces présentes sur le plateau et de maximiser son score.
+
+Le menu de pause permet notamment de sauvegarder la partie pour la reprendre ultérieurement.
+
 ## Personnalisation du jeu
 
 Plusieurs paramètres peuvent être modifiés directement dans le fichier `header.h` :
@@ -156,4 +200,3 @@ Tetriste/
 ├── README.md
 └── .gitignore
 ```
-
