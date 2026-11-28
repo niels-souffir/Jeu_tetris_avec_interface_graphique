@@ -1,4 +1,5 @@
-# Tetriste
+git pull --rebase origin main
+nano README.md# Tetriste
 
 Projet réalisé en février 2024 dans le cadre du cours de Programmation C de L2 Mathématiques-Informatique (MIDO) à l'Université Paris-Dauphine.
 
