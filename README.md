@@ -2,6 +2,11 @@
 
 Projet réalisé en février 2024 dans le cadre du cours de Programmation C de L2 Mathématiques-Informatique (MIDO) à l'Université Paris-Dauphine.
 
+## Contributeurs
+
+- **Niels Souffir** — Étudiant à l'ENSAE Paris.
+- **Oren Elbaz** — Étudiant à CentraleSupélec.
+
 ## Présentation du projet
 
 Tetriste est un jeu de réflexion dans lequel le joueur doit insérer des pièces de différentes formes et couleurs aux extrémités d'un plateau linéaire.
