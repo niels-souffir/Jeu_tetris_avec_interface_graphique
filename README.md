@@ -4,7 +4,7 @@ Projet réalisé en février 2024 dans le cadre du cours de Programmation C de L
 
 ## Contributeurs
 
-- **Niels Souffir** — Étudiant à l' ENSAE Paris.
+- **Niels Souffir** — Étudiant à l'ENSAE Paris.
 - **Oren Elbaz** — Étudiant à CentraleSupélec.
 
 ## Présentation du projet
